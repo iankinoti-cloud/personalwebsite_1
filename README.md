@@ -16,12 +16,12 @@ The page is styled with modern layout patterns, reusable CSS variables, and resp
 ## Built With
 
 - HTML5
-- CSS3
+- CSS
 
 ## Folder Structure
 
 ~~~text
-personalwebsitelab/
+personalwebsite//
 |- index.html
 |- style.css
 |- README.md
