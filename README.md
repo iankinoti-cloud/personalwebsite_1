@@ -1,4 +1,4 @@
-# Ian Kinoti Developer Portfolio
+# Ian Kinoti's Developer Portfolio
 
 A clean, responsive personal portfolio webpage built with HTML and CSS.
 
