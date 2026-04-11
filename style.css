@@ -11,6 +11,7 @@
 	--primary-deep: #073744;
 	--secondary: #1d7f9d;
 	--accent: #d89a2e;
+	--dopamine: #ff7a18;
 	--text: #122230;
 	--text-soft: #4d6170;
 	--radius-sm: 12px;
@@ -247,9 +248,13 @@ a {
 .github-link:hover,
 .github-link:focus-visible {
 	transform: translateY(-2px) scale(1.01);
-	color: #052733;
+	background: linear-gradient(145deg, #fff7ed 0%, #ffe3c2 100%);
+	border-color: rgba(255, 122, 24, 0.75);
+	color: #4a1f00;
 	box-shadow:
-		0 18px 34px rgba(3, 24, 31, 0.28),
+		0 18px 34px rgba(3, 24, 31, 0.22),
+		0 0 0 3px rgba(255, 122, 24, 0.25),
+		0 10px 28px rgba(255, 122, 24, 0.35),
 		0 0 0 1px rgba(255, 255, 255, 0.94) inset;
 	outline: none;
 }
@@ -369,15 +374,19 @@ section:focus-within {
 }
 
 .project-links {
-	margin-top: var(--space-2);
+	margin-top: auto;
 	padding-top: var(--space-2);
 	border-top: 1px solid var(--line);
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.55rem;
 }
 
 .project-links a {
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
+	flex: 1 1 170px;
 	position: relative;
 	overflow: hidden;
 	isolation: isolate;
