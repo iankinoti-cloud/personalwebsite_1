@@ -7,7 +7,18 @@
 	<link rel="stylesheet" href="style.css">
 </head>
 <body>
-	<header class="site-header">
+	<nav class="top-nav" aria-label="Primary">
+		<div class="nav-inner">
+			<a class="brand" href="#top">IK</a>
+			<div class="nav-links">
+				<a href="#about">About</a>
+				<a href="#projects">Projects</a>
+				<a href="https://github.com/iankinoti-cloud" target="_blank" rel="noopener noreferrer">GitHub</a>
+			</div>
+		</div>
+	</nav>
+
+	<header class="site-header" id="top">
 		<div class="header-content">
 			<h1>IAN KINOTI</h1>
 			<p>Software Developer | Moringa School</p>
@@ -20,6 +31,7 @@
 	<main>
 		<section class="about" id="about">
 			<h2>About Me</h2>
+			<p class="section-kicker">Building practical software with clean interfaces and purposeful engineering.</p>
 			<p>
 				I am Ian Kinoti, a software developer learning at Moringa School.
 				I am focused on building practical applications that solve real problems while improving
@@ -38,6 +50,7 @@
 
 		<section class="projects" id="projects">
 			<h2>Projects Showcase</h2>
+			<p class="section-kicker">A selection of projects focused on usability, layout, and implementation quality.</p>
 			<div class="projects-grid">
 				<article class="project-card">
 					<img src="https://dummyimage.com/800x480/0f172a/e2e8f0&text=Calculator+Project" alt="Calculator project preview">
